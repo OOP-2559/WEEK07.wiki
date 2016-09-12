@@ -11,7 +11,7 @@
 * Interface สามารถ inherit ได้จาก interface ได้ตั้งแต่ 1 ตัวขึ้นไป
 * ในขณะที่ class สามารถมี base class ได้เพียง base เดียวเท่านั้น
 
-<code>
+```csharp
 class ClassA
 {
 }
@@ -20,10 +20,46 @@ class ClassB
 {
 }
 
-Class1 : ClassA, ClassB   // error
+class Class1 : ClassA, ClassB   // error ไม่สามารถมี Base class ได้มากกว่า 1 ตัว
 {
 
 }
 
-</code>
+```
 
+## Interface implementation
+* class หรือ struct สามารถ inherit จาก interface ได้ (และได้มากกว่า 1 ตัว)
+
+```csharp
+interface IFaceA
+{
+}
+
+interface IFaceB
+{
+}
+
+class Class1 : IFaceA, IFaceB   // OK สามารถมี Interface ได้มากกว่า 1 ตัว
+{
+
+}
+
+```
+
+ในกรณีที่มี base class ร่วมด้วยในการทำ inheritance จะต้องเขียน base class เป็นลำดับแรก
+
+```csharp
+class ClassA
+{
+}
+
+interface IFaceB
+{
+}
+
+class Class1 : ClassA, IFaceB   // เขียน class ไว้ก่อน ตามด้วย Interface (แต่มีได้ base class เดียวเท่านั้น) 
+{
+
+}
+
+```
