@@ -45,20 +45,20 @@ interface IRemoteControl
 ```csharp
 class SonyTV : Television, IRemoteControl
 {
-    void TurnOn() 
+    public void TurnOn() 
     { 
         Console.WriteLine("TV Turned On.");
     } 
-    void TurnOff()
+    public void TurnOff()
     { 
         Console.WriteLine("TV Turned Off.");
     }
-    void ChannelUp()
+    public void ChannelUp()
     {
         channel++;
         Console.WriteLine("Channel up, current channel is {0}", channel);
     }
-    void ChannelDown();
+    public void ChannelDown();
     {
         channel--;
         Console.WriteLine("Channel down, current channel is {0}", channel);
@@ -71,19 +71,19 @@ class SonyTV : Television, IRemoteControl
 ```csharp
 class DesktopLamp : Lamp, IRemoteControl
 {
-    void TurnOn() 
+    public void TurnOn() 
     { 
         Console.WriteLine("Lamp Turned On.");
     } 
-    void TurnOff()
+    public void TurnOff()
     { 
         Console.WriteLine("Lamp Turned Off.");
     }
-    void ChannelUp()
+    public void ChannelUp()
     {
         Console.WriteLine("Lamp does not have channel.");
     }
-    void ChannelDown();
+    public void ChannelDown();
     {
         Console.WriteLine("Lamp does not have channel.");
     }
