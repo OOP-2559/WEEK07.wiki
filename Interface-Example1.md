@@ -66,3 +66,48 @@ class SonyTV : Television, IRemoteControl
 }
 ```
 
+
+## หลอดไฟตั้งโต๊ะ
+```csharp
+class DesktopLamp : Lamp, IRemoteControl
+{
+    void TurnOn() 
+    { 
+        Console.WriteLine("Lamp Turned On.");
+    } 
+    void TurnOff()
+    { 
+        Console.WriteLine("Lamp Turned Off.");
+    }
+    void ChannelUp()
+    {
+        Console.WriteLine("Lamp does not have channel.");
+    }
+    void ChannelDown();
+    {
+        Console.WriteLine("Lamp does not have channel.");
+    }
+}
+```
+
+#**Implementation**
+
+class Program{
+    static void Main(string[] args) 
+    { 
+        // ควบคุมโทรทัศน์โซนี่ด้วย Remote control ของ sony 
+        SonyTV refTV = new SonyTV();
+        IRemoteControl SonyRemote = refTV;
+        refTV.channel = 10;
+        SonyRemote.TurnOn();
+        SonyRemote.ChennalUp();
+        
+        // ควบคุมโคมไฟตั้งโต๊ะด้วย remote control ของโคมไฟตั้งโต๊ะ
+        DesktopLamp refLamp = new DesktopLamp();
+        IRemoteControl LampRemote = refLamp;
+        refTV.status = 0;
+        LampRemote.TurnOn();
+        LampRemote.ChennalUp();
+    } 
+}
+```
