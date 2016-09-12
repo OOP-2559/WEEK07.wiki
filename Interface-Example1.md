@@ -100,14 +100,14 @@ class Program{
         IRemoteControl SonyRemote = refTV;
         refTV.channel = 10;
         SonyRemote.TurnOn();
-        SonyRemote.ChennalUp();
-        
+        SonyRemote.ChannelUp();
+
         // ควบคุมโคมไฟตั้งโต๊ะด้วย remote control ของโคมไฟตั้งโต๊ะ
         DesktopLamp refLamp = new DesktopLamp();
         IRemoteControl LampRemote = refLamp;
-        refTV.status = 0;
+        refLamp.status = 0;
         LampRemote.TurnOn();
-        LampRemote.ChennalUp();
+        LampRemote.ChannelUp();
     } 
 }
 ```
