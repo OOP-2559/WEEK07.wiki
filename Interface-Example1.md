@@ -13,4 +13,32 @@
 <img src="https://github.com/OOP-2559/WEEK07/blob/master/imgs/Picture1.png" width="500">
 
 และเขียน code ของส่วนต่างๆ ได้ดังนี้
+## เครื่องรับโทรทัศน์
+```csharp
+class Television
+{
+    public int channel {get; set;}
+}
+```
+
+## หลอดไฟตั้งโต๊ะ
+```csharp
+class Lamp
+{
+    public int status {get; set;}
+}
+```
+
+## รีโมตคอลโทรล
+```csharp
+interface IRemoteControl
+{
+    void TurnOn();
+    void TurnOff();
+    void ChannelUp();
+    void ChannelDown();
+}
+```
+
+
 
