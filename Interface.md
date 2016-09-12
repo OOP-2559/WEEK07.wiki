@@ -57,7 +57,8 @@ interface IFaceB
 {
 }
 
-class Class1 : ClassA, IFaceB   // เขียน class ไว้ก่อน ตามด้วย Interface (แต่มีได้ base class เดียวเท่านั้น) 
+class Class1 : ClassA, IFaceB   // เขียน class ไว้ก่อน ตามด้วย Interface 
+                                // (แต่มีได้ base class เดียวเท่านั้น) 
 {
 
 }
