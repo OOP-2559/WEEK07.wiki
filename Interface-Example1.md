@@ -13,6 +13,7 @@
 <img src="https://github.com/OOP-2559/WEEK07/blob/master/imgs/Picture1.png" width="500">
 
 และเขียน code ของส่วนต่างๆ ได้ดังนี้
+#**Base class และ Interface**
 ## เครื่องรับโทรทัศน์
 ```csharp
 class Television
@@ -39,6 +40,29 @@ interface IRemoteControl
     void ChannelDown();
 }
 ```
-
-
+#**Derived classes**
+## โทรทัศน์ (ยี่ห้อโซนี่)
+```csharp
+class SonyTV : Television, IRemoteControl
+{
+    void TurnOn() 
+    { 
+        Console.WriteLine("TV Turned On.");
+    } 
+    void TurnOff()
+    { 
+        Console.WriteLine("TV Turned Off.");
+    }
+    void ChannelUp()
+    {
+        channel++;
+        Console.WriteLine("Channel up, current channel is {0}", channel);
+    }
+    void ChannelDown();
+    {
+        channel--;
+        Console.WriteLine("Channel down, current channel is {0}", channel);
+    }
+}
+```
 
