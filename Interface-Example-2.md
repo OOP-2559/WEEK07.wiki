@@ -10,3 +10,5 @@
 เครื่องบิน - plane | เดิน - taxi() <br> บิน - fly() 
 เรือ - ship | เดิน - sailing()   
 น้ำ - water | ไหล - flow()   
+ข้อมูล - data | ไหล - flow()   
+ดาว - planet | โคจร - orbit()   
