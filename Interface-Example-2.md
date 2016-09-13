@@ -19,10 +19,78 @@
 เราก็จะเขียนเมธอดที่เกี่ยวกับการเดินวิ่งและว่ายน้ำไว้ในส่วน interface
 จากนั้นจึงเขียนรายละเอียดในการกระทำเหล่านั้นไว้ในคลาสลูกที่เหมาะสม
 
-public interface IMovable
-{
+**Interface IMovable**
+```csharp
+    public interface IMovable
+    {
+        void Walk();
+        void Run();
+        void Swim();
+    }
+```
 
-}
+**Interface IMovable**
+```csharp
+    public interface IMovable
+    {
+        void Walk();
+        void Run();
+        void Swim();
+    }
+```
 
-
+**คลาส Person**
+```csharp
+    public class Person : IMovable
+    {
+        public void Walk()
+        {
+            MessageBox.Show("คนเดิน 2 ขา");
+        }
+        public void Run()
+        {
+            MessageBox.Show("คนวิ่ง 2 ขา");
+        }
+        public void Swim()
+        {
+            MessageBox.Show("คนว่ายน้ำ");
+        }
+    }
+```
+**คลาส Cat**
+```csharp
+    public class Cat : IMovable
+    {
+        public void Walk()
+        {
+            MessageBox.Show("แมวเดิน 4 ขา");
+        }
+        public void Run()
+        {
+            MessageBox.Show("แมววิ่ง 4 ขา");
+        }
+        public void Swim()
+        {
+            MessageBox.Show("แมวไม่ชอบน้ำ");
+        }
+    }
+```
+**คลาส Fish**
+```csharp
+public class Fish : IMovable
+    {
+        public void Walk()
+        {
+            MessageBox.Show("ปลาเดินไม่ได้ ยกเว้นปลาตีน");
+        }
+        public void Run()
+        {
+            MessageBox.Show("ปลาวิ่งไม่ได้");
+        }
+        public void Swim()
+        {
+            MessageBox.Show("ปลาว่ายน้ำ");
+        }
+    }
+```
 
