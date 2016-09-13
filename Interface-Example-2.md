@@ -94,3 +94,67 @@ public class Fish : IMovable
     }
 ```
 
+**โปรแกรมหลัก**
+```csharp
+   public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Person p = new Person();
+            p.Walk();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Person p = new Person();
+            p.Run();
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            Person p = new Person();
+            p.Swim();
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            Cat c = new Cat();
+            c.Walk();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            Cat c = new Cat();
+            c.Run();
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            Cat c = new Cat();
+            c.Swim();
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            Fish f = new Fish();
+            f.Walk();
+        }
+
+        private void button8_Click(object sender, EventArgs e)
+        {
+            Fish f = new Fish();
+            f.Run();
+        }
+
+        private void button9_Click(object sender, EventArgs e)
+        {
+            Fish f = new Fish();
+            f.Swim();
+        }
+    }
+```
