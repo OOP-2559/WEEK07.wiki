@@ -8,7 +8,7 @@
  นก - bird | เดิน - walk() <br> บิน - fly() 
 รถยนต์ - car | เดินหน้า - forward() <br> ถอยหลัง - reward() 
 เครื่องบิน - plane | เดิน - taxi() <br> บิน - fly() 
-เรือ - ship | เดิน - sailing()   
+เรือ - ship | แล่น - sailing()   
 น้ำ - water | ไหล - flow()   
 ข้อมูล - data | ไหล - flow()   
 ดาว - planet | โคจร - orbit()   
